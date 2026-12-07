@@ -7,8 +7,9 @@
 :root {
   --black: #000000;
   --white: #ffffff;
-  --red: #a42205;
-  --red-soft: #f00b39;
+  --red: #FF7070;
+  --red-harsh: #580202;
+  --red-soft: #FF7070;
   --text: #1a1a1a;
   --font-body: system-ui, sans-serif;
   --space-sm: 0.5rem;
@@ -348,7 +349,7 @@ main {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--red);
+  color: var(--Black);
 }
 
 .card-title {
@@ -371,7 +372,7 @@ main {
 .recent-card {
   padding: 1.5rem;
   background-color: var(--red-soft);
-  color: var(--white);
+  color: var(--black);
   border-radius: 12px;
   text-align: center;
   width: 50%;
@@ -379,7 +380,7 @@ main {
 }
 
 .sidebar-list {
-  margin-width: 500px;
+  width: 500px;
   margin: 2rem auto;
   padding: 2rem;
   border-radius: 12px;
@@ -420,7 +421,7 @@ main {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--red);
+  color: var(--red-harsh);
 }
 
 .package-name {
@@ -431,7 +432,7 @@ main {
 .package-price {
   font-size: 2.5rem;
   font-weight: 700;
-  color: var(--red);
+  color: var(--red-harsh);
   margin-bottom: 0.5rem;
 }
 
