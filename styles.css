@@ -29,6 +29,11 @@ h2 {
 h3 {
   font-size: var(--fs-h3);
 }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px; /* Adjust this value based on your header height */
+}
 /* =========================
    NAVIGATION & HAMBURGER
 ========================= */

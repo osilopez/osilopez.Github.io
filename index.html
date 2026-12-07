@@ -11,12 +11,9 @@
 </head>
 <!--- AI WAS USED FOR THE INFORMATION FOR THE ARTICLES AND THE HEADERS-->
 
-
-<body>
-
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-      <a href="index.html" class="logo">oso<span class="logo-accent">mma</span></a>
+      <a href="#home" class="logo">oso<span class="logo-accent">mma</span></a>
 
       <input type="checkbox" id="menu-toggle" class="menu-toggle">
 
@@ -27,13 +24,17 @@
       </label>
 
       <ul class="nav-menu">
-        <li><a href="index.html" class="nav-link">Home</a></li>
-        <li><a href="index.html" class="nav-link">Events</a></li>
-        <li><a href="index.html" class="nav-link">Articles</a></li>
-        <li><a href="index.html" class="nav-link">About</a></li>
+        <li><a href="#Portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#sidebar-list" class="nav-link">Events</a></li>
+        <li><a href="#packages" class="nav-link">Prices</a></li>
+        <li><a href="#about-card" class="nav-link">About</a></li>
+        <li><a href="#join" class="nav-link">Contact</a></li>
       </ul>
     </nav>
   </header>
+<body>
+
+
 
   <main>
 
@@ -51,7 +52,7 @@
       </div>
     </section>
 
-    <section class="section">
+    <section  id="Portfolio"class="section">
       <div class="section-inner">
         <h2 class="section-title">Featured Work</h2>
         <p class="section-intro">A collection of fight photography, gym sessions, and combat sports moments.</p>
@@ -123,12 +124,13 @@
             </div>
           </article>
         </div>
-        <aside class="sidebar-list">
-          <h3 class="sidebar-title">Recent Works</h3>
+        <section id="sidebar-list" class="sidebar-list">
+          <h2 class="sidebar-title">Recent Works</h2>
           <p class="sidebar-item">Matador MMA Training Sessions</p>
           <p class="sidebar-item">Local BJJ Tournament</p>
           <p class="sidebar-item">Fight Night Photography</p>
           <p class="sidebar-item">Combat Sports Portrait Sessions</p>
+        </section>
       </div>
     </section>
   </main>
