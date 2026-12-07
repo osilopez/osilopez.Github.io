@@ -7,8 +7,8 @@
 :root {
   --black: #000000;
   --white: #ffffff;
-  --gold: #a42205;
-  --gold-soft: #f5e6a7;
+  --red: #a42205;
+  --red-soft: #f5e6a7;
   --text: #1a1a1a;
   --font-body: system-ui, sans-serif;
   --space-sm: 0.5rem;
@@ -65,7 +65,7 @@ html {
 }
 
 .logo span {
-  color: var(--gold);
+  color: var(--red);
 }
 
 .menu-toggle {
@@ -122,7 +122,7 @@ html {
 
 
 .nav-link:hover {
-  color: var(--gold);
+  color: var(--red);
 }
 
 /* ISSUE: this max-width (desktop-first) query only repeats the hamburger rules above; your other breakpoints are min-width (mobile-first).
@@ -193,7 +193,7 @@ a {
 }
 
 .nav-link {
-  color: var(--gold-soft);
+  color: var(--red-soft);
   font-size: 0.95rem;
 }
 
@@ -232,7 +232,7 @@ main {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 2px;
-  color: var(--gold);
+  color: var(--red);
 }
 
 .hero-title {
@@ -240,7 +240,7 @@ main {
 }
 
 .hero-text {
-  color: var(--gold-soft);
+  color: var(--red-soft);
 }
 
 .button {
@@ -248,15 +248,15 @@ main {
   padding: 0.7rem 1.4rem;
   border-radius: 999px;
   font-weight: 600;
-  border: 2px solid var(--gold);
-  background-color: var(--gold);
+  border: 2px solid var(--red);
+  background-color: var(--red);
   color: var(--black);
 }
 
 .button-outline {
-  border-color: var(--gold);
+  border-color: var(--red);
   background-color: transparent;
-  color: var(--gold);
+  color: var(--red);
 }
 
 /* Sections */
@@ -293,7 +293,7 @@ main {
 .card {
   border-radius: 12px;
   overflow: hidden;
-  background-color: var(--gold-soft);
+  background-color: var(--red-soft);
 }
 
 /* ISSUE: images narrower than the card (e.g. 547px images in a ~650px card at widths 600 to 767px) leave an empty strip on the right, and tall images get cut off at the top.
@@ -348,7 +348,7 @@ main {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--gold);
+  color: var(--red);
 }
 
 .card-title {
@@ -404,7 +404,7 @@ main {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: var(--gold);
+  color: var(--red);
 }
 
 .package-name {
@@ -415,7 +415,7 @@ main {
 .package-price {
   font-size: 2.5rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--red);
   margin-bottom: 0.5rem;
 }
 
@@ -447,7 +447,7 @@ main {
 .team-card {
   border-radius: 12px;
   padding: 1rem;
-  background-color: var(--gold-soft);
+  background-color: var(--red-soft);
 }
 
 .team-name {
@@ -519,7 +519,7 @@ main {
 
 .site-footer {
   background-color: var(--black);
-  color: var(--gold-soft);
+  color: var(--red-soft);
   padding: 2rem 1.5rem;
 }
 
@@ -536,7 +536,7 @@ main {
 }
 
 .footer-link {
-  color: var(--gold);
+  color: var(--red);
   font-size: 0.9rem;
 }
 
