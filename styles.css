@@ -405,6 +405,42 @@ main {
   gap: 1.5rem;
   margin-top: 2rem;
 }
+/* Mobile Layout */
+@media (max-width: 768px) {
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card-image {
+    height: 220px;
+  }
+
+  .package-card {
+    padding: 1.25rem;
+  }
+
+  .sidebar-list {
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .sidebar-title {
+    font-size: 1.75rem;
+  }
+
+  .sidebar-item {
+    font-size: 1.1rem;
+  }
+
+}
+
 
 .package-card {
   border-radius: 12px;
