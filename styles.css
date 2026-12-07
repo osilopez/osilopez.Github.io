@@ -291,15 +291,11 @@ main {
 
 /* ISSUE: images narrower than the card (e.g. 547px images in a ~650px card at widths 600 to 767px) leave an empty strip on the right, and tall images get cut off at the top.
    FIX: add  .card-image img { width: 100%; height: 100%; object-fit: cover; }  */
-.about-card {
-  max-width: 600px;
-  margin: 0 auto;
 
-  padding: 3rem;
-  text-align: center;
-  background-color: var(--gold-soft);
-
-  border-radius: 12px;
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .about-photo {
