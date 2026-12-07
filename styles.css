@@ -1,0 +1,577 @@
+/* MISSING: :root only has colors; the assignment also requires font and spacing variables and a type scale.
+   FIX: add to :root, e.g.  --font-body: system-ui, sans-serif;  --space-sm: 0.5rem;  --space-md: 1rem;  --space-lg: 2rem;
+   --fs-h1: 2.4rem;  --fs-h2: 1.6rem;  --fs-h3: 1.1rem;  then use them below, e.g. padding: var(--space-lg); font-size: var(--fs-h1); */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --gold: #d4af37;
+  --gold-soft: #f5e6a7;
+  --text: #1a1a1a;
+  --font-body: system-ui, sans-serif;
+}
+
+/* =========================
+   NAVIGATION & HAMBURGER
+========================= */
+
+.site-header {
+  background-color: var(--black);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.logo {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: var(--gold-soft);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  cursor: pointer;
+  width: 35px;
+  height: 30px;
+}
+
+.hamburger span {
+  display: block;
+  width: 30px;
+  height: 4px;
+  background-color: #ffffff;
+  border-radius: 2px;
+  margin: 3px 0;
+  transition: all 0.3s ease;
+}
+/* Desktop + Mobile Hamburger Menu */
+/* ISSUE: this block repeats .menu-toggle, .navbar, .hamburger, .nav-menu and .nav-link from just above and overrides them (the max-width block below repeats them a third time).
+   FIX: keep one copy of each nav rule in a single NAVIGATION section and delete the repeats. */
+
+
+
+.menu-toggle:checked ~ .nav-menu {
+  display: flex;
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+}
+
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+/* ISSUE: this max-width (desktop-first) query only repeats the hamburger rules above; your other breakpoints are min-width (mobile-first).
+   FIX: delete this block and handle the nav change inside @media (min-width: 768px) at the bottom of the file. */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 220px;
+    background-color: #111;
+    padding: 1rem;
+    gap: 1rem;
+    text-align: center;
+    border-radius: 0 0 10px 10px;
+  }
+
+  .menu-toggle:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--white);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Layout */
+
+/* ISSUE: .site-header, .navbar, .logo and .nav-link are defined again here, and .nav-links is not used in any page (your HTML uses .nav-menu).
+   FIX: merge anything you need into the NAVIGATION section at the top and delete these duplicates. */
+.site-header {
+  background-color: var(--black);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  font-weight: 700;
+  color: var(--white);
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-link {
+  color: var(--gold-soft);
+  font-size: 0.95rem;
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+main {
+  padding-bottom: 3rem;
+}
+
+/* Hero */
+
+.hero {
+  background-color: var(--black);
+  color: var(--white);
+  padding: 3rem 1.5rem;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+}
+
+.hero-image {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hero-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+.hero-title {
+  font-size: 2.2rem;
+}
+
+.hero-text {
+  color: var(--gold-soft);
+}
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 2px solid var(--gold);
+  background-color: var(--gold);
+  color: var(--black);
+}
+
+.button-outline {
+  border-color: var(--gold);
+  background-color: transparent;
+  color: var(--gold);
+}
+
+/* Sections */
+
+.section {
+  padding: 3rem 1.5rem;
+}
+
+.section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* MISSING: a clear type scale. The h1 on the Events and About pages uses this same class as the h2s, so h1 and h2 look the same size, and the article h1 has no size rule at all.
+   FIX: add h1 { font-size: var(--fs-h1); } and h2 { font-size: var(--fs-h2); }, and give every page's h1 the same style (e.g. a .page-title class). */
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-intro {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Article cards */
+
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--gold-soft);
+}
+
+/* ISSUE: images narrower than the card (e.g. 547px images in a ~650px card at widths 600 to 767px) leave an empty strip on the right, and tall images get cut off at the top.
+   FIX: add  .card-image img { width: 100%; height: 100%; object-fit: cover; }  */
+.card-image {
+  height: 180px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.card-tag {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+
+.card-title {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* Sidebar list */
+
+.sidebar-list {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-radius: 12px;
+  background-color: var(--black);
+  color: var(--white);
+}
+
+.sidebar-title {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar-item {
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Article page */
+.article-layout {
+  flex:wrap  ;
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.article-image {
+  flex-wrap: nowrap;
+  float: left;
+  width: 350px;
+  margin: 0 2rem 1rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.article-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .article-layout {
+    grid-template-columns: 1fr;
+  }
+}
+.article-hero {
+  padding: 3rem 1.5rem 2rem;
+}
+
+.article-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.article-image {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.article-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.article-body p {
+  margin-bottom: 1rem;
+}
+
+.pull-quote {
+  margin: 2rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--gold);
+  background-color: var(--gold-soft);
+  font-style: italic;
+}
+
+/* Related */
+
+.related-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* About / team */
+
+.team-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+.team-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+.spaced {
+  margin-top: 2rem;
+}
+.team-card {
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: var(--gold-soft);
+}
+
+.team-name {
+  font-weight: 600;
+}
+
+.team-role {
+  font-size: 0.9rem;
+  color: #555;
+}
+.join-section {
+    display: grid;
+    grid-template-columns: 1fr minmax(280px, 720px) 1fr;
+    padding: 5rem 1rem;
+    background-color: #ffffff;
+}
+
+.join-card {
+    grid-column: 2;
+    padding: 2.5rem 2rem;
+    background-color: #ffffff;
+    border: 1px solid #d4af37;
+    border-radius: 16px;
+}
+
+.join-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem 1.25rem;
+}
+
+.form-field-full {
+    grid-column: 1 / -1;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.9375rem;
+    font-weight: 700;
+}
+
+/* ISSUE: 'DM Sans' (here and in .form-button) is never loaded, so it falls back to Arial and does not match the system-ui font used on the rest of the site.
+   FIX: use font-family: var(--font-body); after adding --font-body to :root (or load DM Sans with a Google Fonts link and use it site-wide). */
+.form-input {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 1rem;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    border: 1px solid #d4af37;
+    border-radius: 8px;
+}
+
+.form-button {
+    justify-self: start;
+    padding: 0.85rem 1.75rem;
+    font-family: 'DM Sans', Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #000000;
+    border: none;
+    border-radius: 2rem;
+}
+
+/* Footer */
+
+.site-footer {
+  background-color: var(--black);
+  color: var(--gold-soft);
+  padding: 2rem 1.5rem;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.footer-title {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-link {
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+
+/* ISSUE: the hamburger rule near the top has no media query, so the nav links stay hidden behind the 3-line icon even on desktop.
+   FIX: inside this query add  .hamburger { display: none; }  .nav-menu { display: flex; flex-direction: row; position: static; width: auto; background: none; padding: 0; }  */
+@media (min-width: 768px) {
+  .hero-inner {
+    grid-template-columns: 2fr 1.5fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .related-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-inner {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
