@@ -358,14 +358,30 @@ main {
 
 .card-text {
   font-size: 0.9rem;
-  color: #444;
+  color: #050505;
 }
 
 /* Sidebar list */
 
+.recent-grid {
+  display:grid;
+  gap: 1.5rem;
+}
+
+.recent-card {
+  padding: 1.5rem;
+  background-color: var(--red-soft);
+  color: var(--white);
+  border-radius: 12px;
+  text-align: center;
+  width: 50%;
+  justify-self: center;
+}
+
 .sidebar-list {
-  margin-top: 2rem;
-  padding: 1rem;
+  margin-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
   border-radius: 12px;
   background-color: var(--black);
   color: var(--white);
