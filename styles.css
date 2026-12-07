@@ -469,7 +469,7 @@ main {
     grid-column: 2;
     padding: 2.5rem 2rem;
     background-color: #ffffff;
-    border: 1px solid #d4af37;
+    border: 1px solid #f50808;
     border-radius: 16px;
 }
 
@@ -499,7 +499,7 @@ main {
     font-size: 1rem;
     color: #1a1a1a;
     background-color: #ffffff;
-    border: 1px solid #d4af37;
+    border: 1px solid #f50808;
     border-radius: 8px;
 }
 
