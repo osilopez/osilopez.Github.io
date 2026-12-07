@@ -1,45 +1,159 @@
 <!DOCTYPE html>
+<!--
+-->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> oso.mma - Photography | Home</title>
+  <title>UFC SideQuest | Home</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+<!--- AI WAS USED FOR THE INFORMATION FOR THE ARTICLES AND THE HEADERS-->
+
+
 <body>
 
-    <header>
-        <div class="logo">oso.mma</div>
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+        <a href="index.html" class="logo">SIDE<span class="logo-accent">QUEST</span></a>
 
-        <nav>
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Price</a>
-            <a href="#">Portfolio</a>
-            <a href="#">Contact</a>
-        </nav>
-    </header>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
 
-    <div class="sidebar">
-        <div class="line"></div>
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-        <div class="socials">
-            <a href="#">⌂</a>
-            <a href="#">▶</a>
-            <a href="#">◎</a>
+        <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="category.html" class="nav-link">Events</a></li>
+            <li><a href="article.html" class="nav-link">Articles</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-image">
+          <img src="images/mid-mma02.webp" alt="UFC main event in the octagon">
         </div>
-
-        <div class="line"></div>
-    </div>
-
-    <main class="hero">
-        <div class="overlay"></div>
-
         <div class="hero-content">
-            <h1>Osiel Lopez</h1>
-            <h2>Photographer</h2>
+          <span class="hero-tag">Main Story</span>
+          <h1 class="hero-title">UFC 333: Title Fights Shake Up the Divisions</h1>
+          <p class="hero-text">
+            Two championship bouts, surprise finishes, and major changes in the rankings.
+            Catch up on everything that happened at UFC 309.
+          </p>
+          <a href="article.html" class="button">Read Full Story</a>
         </div>
-    </main>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="section-inner">
+        <h2 class="section-title">Latest Stories</h2>
+        <p class="section-intro">Quick updates from recent cards, fighter news, and rankings.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-image">
+              <img src="images/mid-mma03.webp" alt="Fighter walking to the octagon">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Fight Night</span>
+              <h3 class="card-title">Late Knockout Steals the Show in Vegas</h3>
+              <p class="card-text">A back-and-forth battle ends with a clean right hand in the final round.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="images/mid-mma05.webp" alt="Fighter training backstage">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Training</span>
+              <h3 class="card-title">Inside Camp: How Champs Prepare for Five Rounds</h3>
+              <p class="card-text">Conditioning, sparring, and game plans from top-level camps.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+            <img src="images/mid-mma06.webp" alt="Fighter celebrating a win">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Rankings</span>
+              <h3 class="card-title">New Faces in the Top 10 After UFC 309</h3>
+              <p class="card-text">Big wins move rising fighters into the spotlight.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="images/mid-mma07.webp" alt="Fighter celebrating a win">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Highlights</span>
+              <h3 class="card-title">Five Must-See Moments From Last Month</h3>
+              <p class="card-text">Spinning kicks, slick submissions, and wild comebacks.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="images/mid-mma08.webp" alt="Crowd cheering at UFC event">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Fans</span>
+              <h3 class="card-title">How Crowd Energy Changes a Fight</h3>
+              <p class="card-text">Walkouts, chants, and pressure inside the cage.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="images/mid-mma09.webp" alt="Heavyweight fighter posing">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Heavyweight</span>
+              <h3 class="card-title">Power Punchers to Watch This Year</h3>
+              <p class="card-text">Big names and new threats in the division.</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="sidebar-list">
+          <h3 class="sidebar-title">Upcoming Events</h3>
+          <p class="sidebar-item">Oct 12 · UFC Fight Night: Vegas</p>
+          <p class="sidebar-item">Oct 19 · UFC 308: Championship Night</p>
+          <p class="sidebar-item">Oct 26 · UFC International Series: Abu Dhabi</p>
+          <p class="sidebar-item">Nov 2 · UFC Fight Night: New York</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h3 class="footer-title">UFC SideQuest</h3>
+        <p>Simple, clear updates on UFC events, fighters, and stories.</p>
+      </div>
+      <div>
+        <h3 class="footer-title">Contact</h3>
+        <p>Email: info@ufcnewshub.com</p>
+      </div>
+      <div>
+        <h3 class="footer-title">Follow</h3>
+        <p><a href="#" class="footer-link">Instagram</a></p>
+        <p><a href="#" class="footer-link">YouTube</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
