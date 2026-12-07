@@ -357,12 +357,41 @@ main {
   margin-bottom: 0.25rem;
 }
 
-/* Article page */
+/* Services page */
 
-@media (max-width: 768px) {
-  .article-layout {
-    grid-template-columns: 1fr;
-  }
+.package-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.package-card {
+  border-radius: 12px;
+  padding: 1rem;
+  background-color: var(--gold-soft);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.package-name {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.package-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.package-list {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.package-list li {
+  margin-bottom: 0.75rem;
 }
 
 /* About / team */
